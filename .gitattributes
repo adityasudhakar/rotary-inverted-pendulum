@@ -10,3 +10,6 @@
 # `tests/doc_assets.test.mts` fails the build if that rule is broken again.
 *.stl filter=lfs diff=lfs merge=lfs -text
 hardware/** filter=lfs diff=lfs merge=lfs -text
+
+# Keep this small print-ready export downloadable from a normal clone.
+model/pendulum/pendulum-mag-bore-6.3.stl -filter -diff -merge -text

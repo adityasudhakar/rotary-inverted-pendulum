@@ -13,6 +13,14 @@ PLA or PETG, 0.4 mm nozzle, 0.2 mm layer (Bambu Studio defaults). Use
 
 ## Pendulum link — pause printing to insert the coin
 
+For the Rig 3 replacement, use the [6.30 mm magnet-bore STL](https://github.com/adityasudhakar/rotary-inverted-pendulum/blob/main/model/pendulum/pendulum-mag-bore-6.3.stl).
+Its [OpenSCAD source](https://github.com/adityasudhakar/rotary-inverted-pendulum/blob/main/model/pendulum/pendulum-mag-bore-6.3.scad)
+imports the original pendulum mesh, which requires Git LFS when regenerating the
+STL. In Cura Preview, verify the pause occurs while the coin pocket is open,
+just before the first layer that roofs over it. The pause is in the sliced
+G-code.
+
+
 The pendulum link has a slot sized for a UK 2-pence coin (7.12 g) as the
 tip mass. Configure your slicer to **pause on layer 21** — drop the coin
 into the slot, then resume. The next layers seal it in.
